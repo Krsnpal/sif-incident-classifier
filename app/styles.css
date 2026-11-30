@@ -1,0 +1,227 @@
+/* Modern Dark Theme for SIF Precursor Detector Dashboard */
+:root {
+    --bg-dark: #0B1220;
+    --card-surface: #111A2E;
+    --card-hover: #162238;
+    --border-color: #1E293B;
+    --text-primary: #F8FAFC;
+    --text-secondary: #94A3B8;
+    --accent-red: #EF4444;
+    --accent-amber: #F59E0B;
+    --accent-green: #10B981;
+    --accent-blue: #3B82F6;
+    --accent-indigo: #6366F1;
+}
+
+/* Background & Body */
+.stApp {
+    background-color: #0B1220;
+    color: #F8FAFC;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Hide default streamlit elements */
+#MainMenu {visibility: hidden;}
+footer {visibility: hidden;}
+
+/* Custom Top Header */
+.header-container {
+    background: linear-gradient(135deg, rgba(17, 26, 46, 0.95) 0%, rgba(15, 23, 42, 0.9) 100%);
+    backdrop-filter: blur(12px);
+    border: 1px solid #1E293B;
+    border-radius: 16px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.5);
+}
+
+.header-title-box h1 {
+    font-size: 1.75rem;
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    margin: 0;
+    background: linear-gradient(90deg, #F8FAFC 0%, #94A3B8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.header-title-box p {
+    color: #94A3B8;
+    margin: 4px 0 0 0;
+    font-size: 0.875rem;
+}
+
+.header-badges {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.badge {
+    padding: 6px 12px;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.badge-osha {
+    background: rgba(59, 130, 246, 0.15);
+    color: #60A5FA;
+    border: 1px solid rgba(59, 130, 246, 0.3);
+}
+
+.badge-model {
+    background: rgba(16, 185, 129, 0.15);
+    color: #34D399;
+    border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.badge-risk-high {
+    background: rgba(239, 68, 68, 0.2);
+    color: #F87171;
+    border: 1px solid rgba(239, 68, 68, 0.4);
+}
+
+.badge-risk-medium {
+    background: rgba(245, 158, 11, 0.2);
+    color: #FBBF24;
+    border: 1px solid rgba(245, 158, 11, 0.4);
+}
+
+.badge-risk-low {
+    background: rgba(16, 185, 129, 0.2);
+    color: #34D399;
+    border: 1px solid rgba(16, 185, 129, 0.4);
+}
+
+/* Glassmorphism Cards */
+.kpi-card {
+    background: #111A2E;
+    border: 1px solid #1E293B;
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    height: 100%;
+}
+
+.kpi-card:hover {
+    transform: translateY(-2px);
+    border-color: #334155;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.kpi-title {
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #94A3B8;
+    margin-bottom: 8px;
+}
+
+.kpi-value {
+    font-size: 1.85rem;
+    font-weight: 800;
+    color: #F8FAFC;
+    margin-bottom: 4px;
+}
+
+.kpi-subtitle {
+    font-size: 0.75rem;
+    color: #64748B;
+}
+
+/* Incident Report Card */
+.report-card {
+    background: #111A2E;
+    border: 1px solid #1E293B;
+    border-radius: 16px;
+    padding: 20px 22px;
+    margin-bottom: 18px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    transition: all 0.2s ease-in-out;
+}
+
+.report-card:hover {
+    border-color: #38BDF8;
+    box-shadow: 0 6px 20px rgba(56, 189, 248, 0.12);
+}
+
+.report-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #1E293B;
+}
+
+.report-id {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #94A3B8;
+}
+
+.report-narrative {
+    font-size: 0.92rem;
+    line-height: 1.6;
+    color: #E2E8F0;
+    margin: 12px 0;
+    padding: 12px 14px;
+    background: rgba(15, 23, 42, 0.6);
+    border-radius: 10px;
+    border-left: 3px solid #EF4444;
+}
+
+.why-flagged-box {
+    background: rgba(245, 158, 11, 0.1);
+    border: 1px solid rgba(245, 158, 11, 0.25);
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 0.82rem;
+    color: #FDE68A;
+    margin-top: 10px;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+/* Sidebar styling */
+[data-testid="stSidebar"] {
+    background-color: #0A0F1D !important;
+    border-right: 1px solid #1E293B !important;
+}
+
+[data-testid="stSidebarNav"] {
+    padding-top: 10px;
+}
+
+/* Streamlit Inputs & Sliders */
+.stSlider label, .stSelectbox label, .stTextArea label {
+    color: #CBD5E1 !important;
+    font-weight: 500;
+}
+
+.stButton > button {
+    background: linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%);
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    padding: 8px 18px;
+    transition: all 0.2s ease;
+}
+
+.stButton > button:hover {
+    background: linear-gradient(135deg, #3B82F6 0%, #2563EB 100%);
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.35);
+}
