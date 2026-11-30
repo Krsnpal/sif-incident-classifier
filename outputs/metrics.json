@@ -1,0 +1,112 @@
+{
+  "dataset_stats": {
+    "total_samples": 106739,
+    "train_samples": 74717,
+    "val_samples": 16011,
+    "test_samples": 16011,
+    "overall_sif_rate": 0.40843552965645175,
+    "train_sif_rate": 0.4084344928195725,
+    "test_sif_rate": 0.4084067203797389
+  },
+  "default_threshold_0_5": {
+    "logreg_test": {
+      "threshold": 0.5,
+      "precision": 0.864909889444192,
+      "recall": 0.8733751338125095,
+      "f1": 0.8691218992542992,
+      "roc_auc": 0.9537717174086459,
+      "pr_auc": 0.9360707488735991,
+      "confusion_matrix": [
+        [
+          8580,
+          892
+        ],
+        [
+          828,
+          5711
+        ]
+      ],
+      "workload_pct": 41.2403972269065
+    },
+    "svm_test": {
+      "threshold": 0.5,
+      "precision": 0.8840511121628017,
+      "recall": 0.8570117755008411,
+      "f1": 0.8703214784904488,
+      "roc_auc": 0.9536942198162376,
+      "pr_auc": 0.935571656653435,
+      "confusion_matrix": [
+        [
+          8737,
+          735
+        ],
+        [
+          935,
+          5604
+        ]
+      ],
+      "workload_pct": 39.59153082255949
+    },
+    "leaky_test": {
+      "threshold": 0.5,
+      "precision": 0.9233976833976834,
+      "recall": 0.9143599938828567,
+      "f1": 0.9188566159520516,
+      "roc_auc": 0.9792024393400511,
+      "pr_auc": 0.9687898764693498,
+      "confusion_matrix": [
+        [
+          8976,
+          496
+        ],
+        [
+          560,
+          5979
+        ]
+      ],
+      "workload_pct": 40.44094684904128
+    }
+  },
+  "high_recall_tuning": {
+    "target_recall": 0.95,
+    "selected_threshold_val": 0.24757575757575756,
+    "val_metrics_at_selected_threshold": {
+      "threshold": 0.24757575757575756,
+      "precision": 0.738810400094978,
+      "recall": 0.9515290519877676,
+      "f1": 0.8317850698389361,
+      "roc_auc": 0.9553950462654872,
+      "pr_auc": 0.9390092034477903,
+      "confusion_matrix": [
+        [
+          7271,
+          2200
+        ],
+        [
+          317,
+          6223
+        ]
+      ],
+      "workload_pct": 52.607582287177564
+    },
+    "test_metrics_at_selected_threshold": {
+      "threshold": 0.24757575757575756,
+      "precision": 0.7420085877862596,
+      "recall": 0.9513687108120508,
+      "f1": 0.8337465657039469,
+      "roc_auc": 0.9537717174086459,
+      "pr_auc": 0.9360707488735991,
+      "confusion_matrix": [
+        [
+          7309,
+          2163
+        ],
+        [
+          318,
+          6221
+        ]
+      ],
+      "workload_pct": 52.36399975017175
+    }
+  }
+}

@@ -1,0 +1,286 @@
+{
+  "top_sif_precursors": [
+    {
+      "term": "fingertip",
+      "weight": 20.6651
+    },
+    {
+      "term": "lung",
+      "weight": 12.4248
+    },
+    {
+      "term": "finger",
+      "weight": 11.944
+    },
+    {
+      "term": "bleed",
+      "weight": 11.9346
+    },
+    {
+      "term": "partial",
+      "weight": 11.0804
+    },
+    {
+      "term": "spleen",
+      "weight": 10.4912
+    },
+    {
+      "term": "liver",
+      "weight": 10.3762
+    },
+    {
+      "term": "third degree",
+      "weight": 9.5576
+    },
+    {
+      "term": "an to",
+      "weight": 8.6049
+    },
+    {
+      "term": "fingertips",
+      "weight": 8.4809
+    },
+    {
+      "term": "the of",
+      "weight": 8.251
+    },
+    {
+      "term": "bleeding",
+      "weight": 8.2065
+    },
+    {
+      "term": "partially",
+      "weight": 8.2015
+    },
+    {
+      "term": "punctured",
+      "weight": 8.1434
+    },
+    {
+      "term": "in of",
+      "weight": 8.1085
+    },
+    {
+      "term": "head",
+      "weight": 8.0673
+    },
+    {
+      "term": "head injury",
+      "weight": 7.929
+    },
+    {
+      "term": "second and",
+      "weight": 7.9096
+    },
+    {
+      "term": "his back",
+      "weight": 7.6604
+    },
+    {
+      "term": "and burns",
+      "weight": 7.2519
+    },
+    {
+      "term": "back",
+      "weight": 7.1562
+    },
+    {
+      "term": "heat stroke",
+      "weight": 6.9057
+    },
+    {
+      "term": "thumb",
+      "weight": 6.5285
+    },
+    {
+      "term": "the knee",
+      "weight": 6.4008
+    },
+    {
+      "term": "internal",
+      "weight": 6.3886
+    },
+    {
+      "term": "kidney",
+      "weight": 6.3307
+    },
+    {
+      "term": "collapsed lung",
+      "weight": 5.8735
+    },
+    {
+      "term": "shocked",
+      "weight": 5.8694
+    },
+    {
+      "term": "tip",
+      "weight": 5.7202
+    },
+    {
+      "term": "puncturing",
+      "weight": 5.7174
+    },
+    {
+      "term": "lungs",
+      "weight": 5.6349
+    },
+    {
+      "term": "and punctured",
+      "weight": 5.6342
+    },
+    {
+      "term": "suffered and",
+      "weight": 5.5354
+    },
+    {
+      "term": "suffering and",
+      "weight": 5.4942
+    },
+    {
+      "term": "fingers",
+      "weight": 5.2602
+    }
+  ],
+  "top_non_sif_terms": [
+    {
+      "term": "hip",
+      "weight": -12.124
+    },
+    {
+      "term": "lacerated",
+      "weight": -10.6911
+    },
+    {
+      "term": "ankle",
+      "weight": -9.8725
+    },
+    {
+      "term": "breaking",
+      "weight": -8.9788
+    },
+    {
+      "term": "femur",
+      "weight": -8.5078
+    },
+    {
+      "term": "laceration",
+      "weight": -8.2593
+    },
+    {
+      "term": "leg",
+      "weight": -7.4736
+    },
+    {
+      "term": "lower back",
+      "weight": -7.1987
+    },
+    {
+      "term": "lacerating",
+      "weight": -7.1337
+    },
+    {
+      "term": "dehydration",
+      "weight": -6.7893
+    },
+    {
+      "term": "pelvis",
+      "weight": -6.6944
+    },
+    {
+      "term": "tibia",
+      "weight": -6.606
+    },
+    {
+      "term": "second degree",
+      "weight": -6.2476
+    },
+    {
+      "term": "ribs",
+      "weight": -5.7871
+    },
+    {
+      "term": "in laceration",
+      "weight": -5.644
+    },
+    {
+      "term": "lacerations",
+      "weight": -5.4547
+    },
+    {
+      "term": "and back",
+      "weight": -5.4454
+    },
+    {
+      "term": "tendon",
+      "weight": -5.1117
+    },
+    {
+      "term": "wrist",
+      "weight": -5.0849
+    },
+    {
+      "term": "hernia",
+      "weight": -5.055
+    },
+    {
+      "term": "bones",
+      "weight": -5.0539
+    },
+    {
+      "term": "surgery",
+      "weight": -4.8721
+    },
+    {
+      "term": "arm",
+      "weight": -4.7942
+    },
+    {
+      "term": "jaw",
+      "weight": -4.672
+    },
+    {
+      "term": "compound",
+      "weight": -4.617
+    },
+    {
+      "term": "lacerated the",
+      "weight": -4.5958
+    },
+    {
+      "term": "cut",
+      "weight": -4.5405
+    },
+    {
+      "term": "neck",
+      "weight": -4.51
+    },
+    {
+      "term": "was lacerated",
+      "weight": -4.5059
+    },
+    {
+      "term": "back of",
+      "weight": -4.4502
+    },
+    {
+      "term": "back and",
+      "weight": -4.2985
+    },
+    {
+      "term": "fibula",
+      "weight": -3.9875
+    },
+    {
+      "term": "breaking his",
+      "weight": -3.986
+    },
+    {
+      "term": "sustained to",
+      "weight": -3.9604
+    },
+    {
+      "term": "chemical",
+      "weight": -3.91
+    }
+  ]
+}
