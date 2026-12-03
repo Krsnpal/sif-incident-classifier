@@ -26,6 +26,11 @@ st.set_page_config(
 )
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
+import sys
+
+# Ensure the repository root is available for Python imports
+if str(ROOT_DIR) not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR))
 DATA_DIR  = ROOT_DIR / "data"
 MODELS_DIR = ROOT_DIR / "models"
 OUTPUTS_DIR = ROOT_DIR / "outputs"
